@@ -2,13 +2,17 @@
 
 # Katito for Android TV
 
+## Downloader code **2896530**
+
+[Short link](https://aftv.news/2896530) · [Verify the destination](https://aftv.news/2896530+)
+
 [**Download Katito.apk**](https://github.com/katito0720-lab/Katito-Releases/releases/latest/download/Katito.apk) · [All releases](https://github.com/katito0720-lab/Katito-Releases/releases) · [Checksums](https://github.com/katito0720-lab/Katito-Releases/releases/download/v1.2.1/SHA256SUMS.txt)
 
 Katito is a TV player. Bring your own authorized IPTV provider or playlist. No channels, subscriptions or account credentials are included. This release supports Android 7.0 or newer on 32-bit ARM and ARM64 devices.
 
 ## Install on a TV
 
-1. Open **Downloader** and enter the [APK download link](https://github.com/katito0720-lab/Katito-Releases/releases/latest/download/Katito.apk). You can also transfer the APK from a computer.
+1. Open **Downloader**, enter **2896530** and select **Go**. Wait for the redirect to GitHub and the download of **Katito.apk**.
 2. When Android asks, allow Downloader to install apps, confirm **Install**, then turn that permission back off if you no longer need it.
 3. Open the black cat icon. Choose **Continue without account** and add your provider in **Live TV**. The public app has separate settings from test versions.
 
